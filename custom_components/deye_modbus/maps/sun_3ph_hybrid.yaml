@@ -279,6 +279,7 @@ sensors:
   - name: Grid Frequency
     unique_id: grid_frequency
     register_type: holding
+    poll: fast
     address: 609
     count: 1
     scale: 0.01
